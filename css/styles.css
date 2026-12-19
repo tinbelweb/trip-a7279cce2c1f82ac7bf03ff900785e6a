@@ -38,3 +38,17 @@
 @media(max-width:480px){.room-preview-images{gap:1px}}
 
 .load-error{padding:1rem;margin:1rem 0;background:#fae1cf;border:1px solid #b56943;border-radius:10px;color:#653e2d}
+
+/* Structured details for booked sightseeing tours */
+.tour-details{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;margin:9px 0 2px;font-size:12px;line-height:1.45;overflow-wrap:anywhere}.tour-details dt{font-weight:650;color:var(--navy);margin-top:6px}.tour-details dd{margin:0;color:var(--muted)}.sight-entry > div{min-width:0}
+
+/* Expand longer sightseeing descriptions; keep title and map link visible. */
+.sight-copy{flex:1;min-width:0}
+.sight-summary{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;line-height:1.45;max-height:2.9em;overflow-wrap:anywhere}
+.sight-summary:empty{display:none}
+.sight-copy:not(.is-expanded) .tour-details{display:none}
+.sight-copy.is-expanded .sight-summary{display:block;max-height:none;-webkit-line-clamp:unset;overflow:visible}
+.sight-expand{display:block;padding:3px 0 0;border:0;background:none;color:#246b78;font-size:12px;font-weight:650;text-align:left}
+.sight-expand:hover{text-decoration:underline}
+.sight-expand[hidden]{display:none}
+@media print{.sight-copy .sight-summary{display:block!important;max-height:none!important;overflow:visible!important;-webkit-line-clamp:unset!important}.sight-copy .tour-details{display:grid!important}.sight-expand{display:none!important}}

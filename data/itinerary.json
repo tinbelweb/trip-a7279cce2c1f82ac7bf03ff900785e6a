@@ -665,6 +665,24 @@
       "Map": "https://www.google.com/maps/search/?api=1&query=Mount%20Lycabettus%20Athens%20Greece"
     },
     {
+      "Country": "Greece",
+      "Base": "Athens",
+      "Attraction": "Plaka and Anafiotika",
+      "Suggested date": null,
+      "Priority / plan": "Flexible",
+      "Notes": "Historic lanes and whitewashed houses below the Acropolis.",
+      "Map": "https://www.google.com/maps/search/?api=1&query=Plaka%20Anafiotika%20Athens"
+    },
+    {
+      "Country": "Greece",
+      "Base": "Athens",
+      "Attraction": "Monastiraki and Psyrri",
+      "Suggested date": null,
+      "Priority / plan": "Flexible",
+      "Notes": "Explore the square, market streets, cafés and views of the Acropolis.",
+      "Map": "https://www.google.com/maps/search/?api=1&query=Monastiraki%20Psyrri%20Athens"
+    },
+    {
       "Country": "Albania",
       "Base": "Berat",
       "Attraction": "Berat old town",

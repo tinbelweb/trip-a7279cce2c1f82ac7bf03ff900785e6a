@@ -20,9 +20,10 @@
       "Date": "2026-12-23T00:00:00",
       "Country": "Greece",
       "Base / route": "Athens",
-      "Schedule": "08:15 Klook half-day tour; Acropolis and Parthenon",
+      "Schedule": "08:00 arrive at KeyTours office (26 Athanasiou Diakou); 08:15 depart on Klook Athens & Acropolis half-day tour; 12:00 expected return.",
       "Overnight": "Athens",
-      "Map": "https://www.google.com/maps/search/?api=1&query=Athens%20Greece"
+      "Map": "https://www.google.com/maps/search/?api=1&query=KeyTours%2C%20Athanasiou%20Diakou%2026%2C%20Athens%20117%2043%2C%20Greece",
+      "Map label": "Meeting point"
     },
     {
       "Date": "2026-12-24T00:00:00",
@@ -649,11 +650,19 @@
     {
       "Country": "Greece",
       "Base": "Athens",
-      "Attraction": "Acropolis / Parthenon",
+      "Attraction": "Athens & Acropolis Half-Day Tour",
       "Suggested date": "2026-12-23T00:00:00",
       "Priority / plan": "Scheduled",
-      "Notes": "08:15 Klook half-day tour",
-      "Map": "https://www.google.com/maps/search/?api=1&query=Acropolis%20of%20Athens"
+      "Notes": "08:15 departure · Klook / KeyTours · 3 hr 30 min guided tour",
+      "Map": "https://www.google.com/maps/search/?api=1&query=KeyTours%2C%20Athanasiou%20Diakou%2026%2C%20Athens%20117%2043%2C%20Greece",
+      "Map label": "Meeting point",
+      "Tour": {
+        "Meet": "08:00 · KeyTours office, Athanasiou Diakou 26, Athens 117 43",
+        "Return": "Expected 12:00; schedule subject to traffic and weather",
+        "Highlights": "Syntagma Square, Tomb of the Unknown Soldier, National Garden, Presidential Mansion, Panathenaic Stadium, Hadrian’s Arch, Temple of Olympian Zeus, Academy of Athens, Acropolis and Parthenon",
+        "Included": "Acropolis admission, English-speaking licensed guide, round-trip bus transfers, on-board Wi-Fi and headsets",
+        "Operator": "KeyTours · +30 210 923 3166 · reservations@keytours.gr"
+      }
     },
     {
       "Country": "Greece",

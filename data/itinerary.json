@@ -31,7 +31,8 @@
       "Base / route": "Tirana / Berat",
       "Schedule": "08:45 A3970 ATH–TIA; 09:05 arrive; 10:00 Sixt pickup; drive to Berat; 14:00 hotel check-in",
       "Overnight": "Berat",
-      "Map": "https://www.google.com/maps/search/?api=1&query=Berat%20Albania"
+      "Map": "https://maps.app.goo.gl/wHGZVr1BPbaKV2mD8",
+      "Map label": "Hotel meeting point"
     },
     {
       "Date": "2026-12-25T00:00:00",
@@ -185,7 +186,7 @@
       "Out time": "11:00",
       "Nights": 1,
       "Amenities": "Breakfast, 2 Rooms",
-      "Map": "https://www.google.com/maps/search/?api=1&query=Berat%20Albania",
+      "Map": "https://maps.app.goo.gl/wHGZVr1BPbaKV2mD8",
       "Booking link": "https://www.booking.com/Share-eLLoP8",
       "Room preview title": "Accommodation gallery",
       "Room preview link": "https://www.booking.com/Share-eLLoP8",
